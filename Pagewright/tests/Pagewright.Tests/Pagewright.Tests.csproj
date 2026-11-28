@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <!-- Default: test the net8.0 build. Run with -p:UseNs2=true to test the netstandard2.0 build (the one .NET Framework apps use). -->
+  <ItemGroup Condition="'$(UseNs2)' != 'true'">
+    <ProjectReference Include="..\..\src\Pagewright\Pagewright.csproj" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UseNs2)' == 'true'">
+    <ProjectReference Include="..\..\src\Pagewright\Pagewright.csproj" SetTargetFramework="TargetFramework=netstandard2.0" />
+  </ItemGroup>
+</Project>

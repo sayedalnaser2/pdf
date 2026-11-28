@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- the WPF demo's document code has no WPF in it, so it can run in a console too -->
+    <Compile Include="..\Pagewright.WpfDemo\InvoiceDocument.cs" Link="InvoiceDocument.cs" />
+    <ProjectReference Include="..\..\src\Pagewright\Pagewright.csproj" />
+  </ItemGroup>
+</Project>

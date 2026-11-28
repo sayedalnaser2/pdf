@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>Pagewright</AssemblyName>
+    <RootNamespace>Pagewright</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>Pagewright: a dependency-free PDF generation library with a fluent layout API.</Description>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <InternalsVisibleToTests>true</InternalsVisibleToTests>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Pagewright.Tests" />
+  </ItemGroup>
+</Project>
